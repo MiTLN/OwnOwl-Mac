@@ -1,0 +1,48 @@
+{
+ "explain_en": {
+  "identical_to_resident": null,
+  "tokens": 128,
+  "prefill_s": 6.88,
+  "decode_tok_s": 2.33,
+  "GB_read": 285.0,
+  "hit": 0,
+  "prefetch_hit": 0,
+  "miss": 53690,
+  "prefetch_wasted": 0,
+  "evict": 0,
+  "io_wait_s": 45.2,
+  "decode_s": 54.51,
+  "t_start": 1794128856.72,
+  "t_end": 1794128918.11,
+  "prefetch_issued": 0,
+  "GB_wasted_prefetch": 0.0,
+  "GB_per_token": 2.227,
+  "GB_read_actual": 285.0,
+  "cancelled_jobs": 0
+ },
+ "chat_ru": {
+  "identical_to_resident": null,
+  "tokens": 128,
+  "prefill_s": 6.62,
+  "decode_tok_s": 2.33,
+  "GB_read": 281.1,
+  "hit": 0,
+  "prefetch_hit": 0,
+  "miss": 52948,
+  "prefetch_wasted": 0,
+  "evict": 0,
+  "io_wait_s": 44.7,
+  "decode_s": 54.5,
+  "t_start": 1794128918.11,
+  "t_end": 1794128979.24,
+  "prefetch_issued": 0,
+  "GB_wasted_prefetch": 0.0,
+  "GB_per_token": 2.196,
+  "GB_read_actual": 281.1,
+  "cancelled_jobs": 0
+ },
+ "_memory": {
+  "mlx_peak_GiB": 3.24,
+  "footprint": "python3 [97584]: 64-bit    Footprint: 3955 MB (16384 bytes per page)"
+ }
+}

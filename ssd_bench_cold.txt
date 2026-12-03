@@ -1,0 +1,20 @@
+wrote 24.0 GiB in 5.1s
+23:38:16 expert (9 reads, 2.53MiB)  thr=  8  3.74 GB/s  ->  3.9 tok/s @0.95 GB/tok,  8.3 @0.45
+23:38:17 expert (9 reads, 2.53MiB)  thr= 16  6.37 GB/s  ->  6.7 tok/s @0.95 GB/tok, 14.2 @0.45
+23:38:17 expert (9 reads, 2.53MiB)  thr= 32  6.51 GB/s  ->  6.9 tok/s @0.95 GB/tok, 14.5 @0.45
+23:38:18 expert (9 reads, 2.53MiB)  thr= 64  6.45 GB/s  ->  6.8 tok/s @0.95 GB/tok, 14.3 @0.45
+23:38:18 expert (9 reads, 2.53MiB)  thr=128  6.69 GB/s  ->  7.0 tok/s @0.95 GB/tok, 14.9 @0.45
+23:38:19 expert (9 reads, 2.53MiB)  thr=256  6.85 GB/s  ->  7.2 tok/s @0.95 GB/tok, 15.2 @0.45
+23:38:19 block 2.53 MiB             thr=  8  6.70 GB/s  ->  7.0 tok/s @0.95 GB/tok, 14.9 @0.45
+23:38:20 block 2.53 MiB             thr= 32  6.24 GB/s  ->  6.6 tok/s @0.95 GB/tok, 13.9 @0.45
+23:38:20 block 2.53 MiB             thr= 64  6.92 GB/s  ->  7.3 tok/s @0.95 GB/tok, 15.4 @0.45
+23:38:20 block 2.53 MiB             thr=128  6.94 GB/s  ->  7.3 tok/s @0.95 GB/tok, 15.4 @0.45
+23:38:21 block 8 MiB                thr=  8  7.48 GB/s  ->  7.9 tok/s @0.95 GB/tok, 16.6 @0.45
+23:38:21 block 8 MiB                thr= 32  7.90 GB/s  ->  8.3 tok/s @0.95 GB/tok, 17.6 @0.45
+23:38:22 block 8 MiB                thr= 64  8.81 GB/s  ->  9.3 tok/s @0.95 GB/tok, 19.6 @0.45
+23:38:22 block 8 MiB                thr=128  9.36 GB/s  ->  9.9 tok/s @0.95 GB/tok, 20.8 @0.45
+23:38:22 block 32 MiB               thr=  8  9.61 GB/s  -> 10.1 tok/s @0.95 GB/tok, 21.3 @0.45
+23:38:22 block 32 MiB               thr= 32 10.92 GB/s  -> 11.5 tok/s @0.95 GB/tok, 24.3 @0.45
+23:38:23 block 32 MiB               thr= 64  4.80 GB/s  ->  5.0 tok/s @0.95 GB/tok, 10.7 @0.45
+23:38:24 block 32 MiB               thr=128  6.28 GB/s  ->  6.6 tok/s @0.95 GB/tok, 14.0 @0.45
+test file removed

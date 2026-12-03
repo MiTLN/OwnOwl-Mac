@@ -1,0 +1,2 @@
+profile,trial,status,elapsed_sec,completion_tokens,prompt_tokens,end_to_end_tps,swap_bytes_before,swap_bytes_after,finish_reason,error
+offload:0.4,1,ok,49.051,128,65,2.61,3315272253,3315272253,length,

@@ -1,0 +1,15 @@
+[
+  {
+    "profile": "offload:0.4",
+    "trial": 1,
+    "status": "ok",
+    "elapsed_sec": 30.0344,
+    "completion_tokens": 128,
+    "prompt_tokens": 65,
+    "end_to_end_tps": 4.262,
+    "text": "<think>\nOkay, the user is asking about designing a memory hierarchy for Mixture-of-Experts (MoE) language models. They want practical explanations covering DRAM, NAND SSD, expert-cache miss, prefetching, memory bandwidth, and energy. Let me break this down.\n\nFirst, I need to recall what MoE models are. They use multiple expert models, and each input activates a subset. So, the memory hierarchy must handle varying expert data access patterns.\n\nDRAM is fast but limited in size. For MoE, experts might be loaded into DRAM to reduce latency. But if there's not enough DRAM, some experts",
+    "finish_reason": "length",
+    "swap_bytes_before": 3323660861,
+    "swap_bytes_after": 3323660861
+  }
+]

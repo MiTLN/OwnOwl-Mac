@@ -1,0 +1,33 @@
+sampled 48 experts, 121.5 MiB, zstd=no
+
+[biases(BF16)]  share of expert bytes: 5.6%
+  H_byte             mean=5.0476
+  H_hi_byte          mean=1.0343
+  H_lo_byte          mean=7.1084
+  zlib6_shuffled     mean=0.5623
+  zlib6              mean=0.6670
+  zlib_dec_GBps      mean=0.3787
+  lzma               mean=0.5802
+  -> entropy-coder limit for this part: 50.9% of original size
+
+[scales(BF16)]  share of expert bytes: 5.6%
+  H_byte             mean=5.4018
+  H_hi_byte          mean=1.8996
+  H_lo_byte          mean=6.9739
+  zlib6_shuffled     mean=0.6249
+  zlib6              mean=0.6749
+  zlib_dec_GBps      mean=0.3623
+  lzma               mean=0.5553
+  -> entropy-coder limit for this part: 55.5% of original size
+
+[weight(U32,4bit)]  share of expert bytes: 88.9%
+  H_byte             mean=7.4182
+  H_nibble           mean=3.7097
+  H_nibble_order1    mean=3.7086
+  nibble_hist: [0.0188, 0.0102, 0.0183, 0.0302, 0.0475, 0.0685, 0.0917, 0.1109, 0.1233, 0.1216, 0.1091, 0.0875, 0.0649, 0.0434, 0.0293, 0.0248]
+  zlib6              mean=0.9365
+  zlib_dec_GBps      mean=0.4058
+  lzma               mean=0.9418
+  -> entropy-coder limit for this part: 92.7% of original size
+
+Entropy-coding limit for a whole expert: 88.3% of original (read speedup x1.13 at the same SSD speed)

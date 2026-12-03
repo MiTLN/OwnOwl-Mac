@@ -1,0 +1,10 @@
+[
+  {
+    "profile": "offload:0.4",
+    "trial": null,
+    "status": "error",
+    "error": "Server exited while starting; check its .log file",
+    "swap_bytes_before": 3315272253,
+    "swap_bytes_after": 3315272253
+  }
+]

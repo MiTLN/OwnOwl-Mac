@@ -1,0 +1,32 @@
+{
+ "explain_en": {
+  "identical_to_resident": null,
+  "tokens": 32,
+  "prefill_s": 4.59,
+  "decode_tok_s": 4.34,
+  "GB_read": 69.6,
+  "hit": 5635,
+  "prefetch_hit": 8751,
+  "miss": 2441,
+  "prefetch_wasted": 1921,
+  "evict": 34,
+  "io_wait_s": 7.1,
+  "decode_s": 7.14,
+  "t_start": 1794128632.54,
+  "t_end": 1794128644.27,
+  "prefetch_issued": 10672,
+  "GB_wasted_prefetch": 10.2,
+  "GB_per_token": 2.175,
+  "GB_read_actual": 69.6,
+  "cancelled_jobs": 0
+ },
+ "_verify": {
+  "checked": 124,
+  "equal": 124,
+  "max_abs": 0.0
+ },
+ "_memory": {
+  "mlx_peak_GiB": 12.17,
+  "footprint": "python3 [96471]: 64-bit    Footprint: 13 GB (16384 bytes per page)"
+ }
+}

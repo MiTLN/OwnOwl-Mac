@@ -1,0 +1,24 @@
+{
+ "explain_en": {
+  "identical_to_resident": true,
+  "tokens": 128,
+  "prefill_s": 0.24,
+  "decode_tok_s": 22.4,
+  "GB_read": 0.6,
+  "hit": 52267,
+  "prefetch_hit": 0,
+  "miss": 0,
+  "prefetch_wasted": 228,
+  "prefetch_skip": 0,
+  "evict": 0,
+  "io_wait_s": 0.0,
+  "gpu_wait_s": 3.65,
+  "host_between_layers_s": 0.51,
+  "in_layer_incl_io_s": 1.75
+ },
+ "_memory": {
+  "mlx_peak_GiB": 16.42,
+  "rss_GiB": 13.21,
+  "footprint": "python3 [79744]: 64-bit    Footprint: 17 GB (16384 bytes per page)"
+ }
+}

@@ -1,0 +1,65 @@
+23:19:32
+PhysMem: 23G used (4432M wired, 2085M compressor), 8448M unused.
+74796 534496 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+23:19:36
+PhysMem: 23G used (3895M wired, 2085M compressor), 7968M unused.
+74796 919472 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+23:19:40
+PhysMem: 23G used (3956M wired, 2085M compressor), 7902M unused.
+74796 1069584 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3
+23:19:44
+PhysMem: 26G used (5298M wired, 2085M compressor), 5381M unused.
+74796 1069712 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3
+74817 1593200 VLLM::EngineCore   
+23:19:48
+PhysMem: 31G used (12G wired, 2690M compressor), 21M unused.
+74796 443600 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 1145200 VLLM::EngineCore   
+23:19:52
+PhysMem: 31G used (14G wired, 3585M compressor), 77M unused.
+74796 823568 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2525872 VLLM::EngineCore   
+23:19:56
+PhysMem: 31G used (14G wired, 3674M compressor), 90M unused.
+74796 823696 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2530192 VLLM::EngineCore   
+23:20:00
+PhysMem: 31G used (14G wired, 3650M compressor), 92M unused.
+74796 823696 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2528496 VLLM::EngineCore   
+23:20:04
+PhysMem: 31G used (14G wired, 3616M compressor), 153M unused.
+74796 825712 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2543120 VLLM::EngineCore   
+23:20:08
+PhysMem: 31G used (14G wired, 3540M compressor), 80M unused.
+74796 825792 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2554208 VLLM::EngineCore   
+23:20:12
+PhysMem: 31G used (14G wired, 3528M compressor), 88M unused.
+74796 825824 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2554208 VLLM::EngineCore   
+23:20:16
+PhysMem: 31G used (14G wired, 3521M compressor), 82M unused.
+74796 825872 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2554224 VLLM::EngineCore   
+23:20:19
+PhysMem: 31G used (14G wired, 3516M compressor), 86M unused.
+74796 825872 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2554928 VLLM::EngineCore   
+23:20:23
+PhysMem: 31G used (14G wired, 3511M compressor), 96M unused.
+74796 825872 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2554928 VLLM::EngineCore   
+23:20:27
+PhysMem: 31G used (14G wired, 3452M compressor), 92M unused.
+74796 823888 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2538816 VLLM::EngineCore   
+23:20:31
+PhysMem: 31G used (14G wired, 3440M compressor), 85M unused.
+74796 823904 ~/.venv-vllm-metal/bin/python3 ~/.venv-vllm-metal/bin/vllm serve mlx-community/Qwen3-
+74817 2538816 VLLM::EngineCore   
+23:20:35
+PhysMem: 19G used (3866M wired, 3193M compressor), 12G unused.
+23:20:39
+PhysMem: 19G used (3909M wired, 3149M compressor), 12G unused.

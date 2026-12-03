@@ -1,0 +1,13 @@
+{
+  "created_local": "2026-11-08T00:01:04.833834+02:00",
+  "host": "macOS-27.2-arm64-arm-64bit",
+  "model": "~/Downloads/moe_mac_prototype/cold_model",
+  "profiles": [
+    "offload:0.4"
+  ],
+  "trials": 1,
+  "max_tokens": 128,
+  "context": 2048,
+  "prompt": "You are an experienced systems engineer. Explain, in practical terms, how to design a memory hierarchy for serving Mixture-of-Experts language models, including the roles of DRAM, NAND SSD, expert-cache miss, prefetching, memory bandwidth, and energy. Give a concise answer.",
+  "notes": "Throughput is completion tokens / whole HTTP request elapsed time (includes prefill). Prefix caching disabled. Not NPU power or pure decode tps."
+}

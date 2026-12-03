@@ -1,0 +1,10 @@
+
+== Running offload:0.4 ==
+vllm serve mlx-community/Qwen3-30B-A3B-4bit --host 127.0.0.1 --port 18733 --max-model-len 2048 --max-num-seqs 1 --gpu-memory-utilization 0.4 --no-enable-prefix-caching --additional-config {"moe_expert_offload": {"cache_gb": 0.4}}
+Server ready. Warming up...
+  trial 1: 128 tokens; 32.4318s; 3.947 tok/s
+Finished offload:0.4
+
+===== Summary: end-to-end completion tok/s =====
+offload:0.4      avg    3.95 tok/s  n=1
+Saved: ~/Downloads/moe_mac_prototype/mac_moe_memory_test/results.csv

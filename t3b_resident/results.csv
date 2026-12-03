@@ -1,0 +1,2 @@
+profile,trial,status,elapsed_sec,completion_tokens,prompt_tokens,end_to_end_tps,swap_bytes_before,swap_bytes_after,finish_reason,error
+resident,1,ok,4.7241,256,65,54.19,3315272253,3315272253,length,

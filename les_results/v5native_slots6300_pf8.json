@@ -1,0 +1,19 @@
+{
+ "explain_en": {
+  "identical_to_resident": true,
+  "tokens": 128,
+  "prefill_s": 0.25,
+  "decode_tok_s": 30.87,
+  "GB_read": 0.6,
+  "hit": 52267,
+  "prefetch_hit": 0,
+  "miss": 0,
+  "prefetch_wasted": 228,
+  "evict": 0,
+  "io_wait_s": 0.0
+ },
+ "_memory": {
+  "mlx_peak_GiB": 16.42,
+  "footprint": "python3 [80093]: 64-bit    Footprint: 17 GB (16384 bytes per page)"
+ }
+}

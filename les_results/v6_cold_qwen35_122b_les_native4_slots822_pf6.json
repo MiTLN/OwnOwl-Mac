@@ -1,0 +1,32 @@
+{
+ "explain_en": {
+  "identical_to_resident": null,
+  "tokens": 128,
+  "prefill_s": 4.08,
+  "decode_tok_s": 3.78,
+  "GB_read": 184.5,
+  "hit": 21746,
+  "prefetch_hit": 19728,
+  "miss": 12217,
+  "prefetch_wasted": 2817,
+  "evict": 34,
+  "io_wait_s": 15.4
+ },
+ "chat_ru": {
+  "identical_to_resident": null,
+  "tokens": 128,
+  "prefill_s": 3.45,
+  "decode_tok_s": 4.16,
+  "GB_read": 182.2,
+  "hit": 21726,
+  "prefetch_hit": 17933,
+  "miss": 13302,
+  "prefetch_wasted": 3079,
+  "evict": 69,
+  "io_wait_s": 15.4
+ },
+ "_memory": {
+  "mlx_peak_GiB": 7.5,
+  "footprint": "python3 [85790]: 64-bit    Footprint: 8374 MB (16384 bytes per page)"
+ }
+}
